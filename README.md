@@ -1,5 +1,7 @@
 # AraCoNER: Arabic Complex Named Entity Recognition Dataset
-
+<p align="center">
+  <img src="araconer_overview.png" alt="AraCoNER entity types" width="500">
+</p>
 ## Overview
 Gold (human-annotated): 5,610 sentences, 98,722 tokens, 12,172 entities.
 Silver (LLM-annotated): 5,000 sentences, 114,729 tokens, 12,700 entities.
