@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the paper below."
+title: "AraCoNER: Arabic Complex NER with Gold and Silver Labels"
+license: CC-BY-SA-4.0
+repository-code: "https://github.com/AraCoNERI/Dataset"
+authors:
+  - family-names: Alruwaili
+    given-names: Wesam
+  - family-names: Altwaijry
+    given-names: Najwa
+  - family-names: Al-Turaiki
+    given-names: Isra
+preferred-citation:
+  type: article
+  title: "AraCoNER: Arabic Complex NER with Gold and Silver Labels"
+  authors:
+    - family-names: Alruwaili
+      given-names: Wesam
+    - family-names: Altwaijry
+      given-names: Najwa
+    - family-names: Al-Turaiki
+      given-names: Isra
+  journal: "Electronics"
+  volume: 15
+  issue: 4
+  start: 750
+  year: 2026
+  publisher:
+    name: "MDPI"
+  doi: "10.3390/electronics15040750"
